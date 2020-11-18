@@ -1,4 +1,6 @@
 ![Logo](https://cdn.discordapp.com/attachments/760248108495274024/778004613910888458/RevatureWithText.png)
+### The src folder contains the **main** and **test** packages.
+
 # Main
 This is where the magic happens. The client engagement portal backend is split between 4 packages. They are:
 * The Controller Package
