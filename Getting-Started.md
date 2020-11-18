@@ -4,7 +4,7 @@
 3. Starting on AWS
 
 ## Downloading
-Go to [the main branch of the repository](https://github.com/revaturelabs/client-engagement-portal-back) and click the green 'Code' button and copy the HTTPS link and clone the repo.  
+Go to [the main branch of the repository](https://github.com/revaturelabs/client-engagement-portal-back) and click the green 'Code' button and copy the HTTPS link and clone the repo. Downloading from other branches voids any and all warranties.
 
 ## Starting Locally
 Import the project at the root directory containing the pom.xml into an IDE with Spring Tool Suite installed. All you should have to do is go to the boot dashboard and start the project.
