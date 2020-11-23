@@ -4,7 +4,6 @@
 # Contents
 * What is the Client Engagement Portal?
 * What is the Client Engagement Portal For?
-* How Does the Client Engagement Portal Accomplish its Goals?
 * How to Get Started
 * Wiki Index
 
