@@ -12,5 +12,5 @@
 10. Use Jenkins File Scripts for each project (check root directory). 
 11. Contact Revature management to get access to S3 IAM. 
 12. Put keys into Jenkins. 
-13. Create S3 public Bucket set up to host a static website. 
-14. Deploy Front end to S3 and Back-end to EC2.
+13. Create a S3 public Bucket set up to host a static website. 
+14. Deploy the Front end to S3 and the Back-end to EC2.
