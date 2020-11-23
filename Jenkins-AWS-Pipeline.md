@@ -1,3 +1,5 @@
+![Logo](https://cdn.discordapp.com/attachments/760248108495274024/778004613910888458/RevatureWithText.png)
+
 1. Create an account with AWS so that you can access the AWS console. 
 2. Create an EC2 Instance. Set up a t2 medium instance with additional Elastic Block Storage (2GB). 
 3. SSH into EC2, and install git, Jenkins, maven, and java 8 using the package manager. Start Jenkins. 
