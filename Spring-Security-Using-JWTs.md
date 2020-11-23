@@ -1,21 +1,13 @@
 In order to start Spring security, you will need three dependencies (They should be in the pom.xml:
-<dependency>
-	<groupId>org.springframework.boot</groupId>
-	<artifactId>spring-boot-starter-security</artifactId>
-</dependency>
+* [https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security)
+* [https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-resource-server](https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-resource-server)
+* [https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-jose](https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-jose)
+###Configuration
+Add Application.yml into src/main/resources to point to your Cognito User Pool: [[Copy from application.yml]]
 
-<!-- https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-resource-server -->
-<dependency>
-	<groupId>org.springframework.security</groupId>
-	<artifactId>spring-security-oauth2-resource-server</artifactId>
-	<version>5.4.0</version>
-</dependency>
+Note : You can get jwk issuer-uri from https://cognito-idp.{region}.amazonaws.com/{userPoolId}/.well-known/jwks.json
 
-<!-- https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-jose -->
-<dependency>
-	<groupId>org.springframework.security</groupId>
-	<artifactId>spring-security-oauth2-jose</artifactId>
-	<version>5.4.0</version>
-</dependency>
+
+You will need to override the default configuration to allow Cross-Origin and to authorize every request that comes in (apart from what is on the whitelist) (See com.engagement.util.SecurityConfigurer.java to see how this was done)
 
 
