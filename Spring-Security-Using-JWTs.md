@@ -2,6 +2,7 @@ In order to start Spring security, you will need three dependencies (They should
 * [https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security)
 * [https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-resource-server](https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-resource-server)
 * [https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-jose](https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-jose)
+
 ### Configuration
 Add Application.yml into src/main/resources to point to your Cognito User Pool: 
 > spring:
