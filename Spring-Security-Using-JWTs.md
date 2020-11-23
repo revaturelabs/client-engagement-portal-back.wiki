@@ -2,7 +2,7 @@ In order to start Spring security, you will need three dependencies (They should
 * [https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security)
 * [https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-resource-server](https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-resource-server)
 * [https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-jose](https://mvnrepository.com/artifact/org.springframework.security/spring-security-oauth2-jose)
-###Configuration
+### Configuration
 Add Application.yml into src/main/resources to point to your Cognito User Pool: [[Copy from application.yml]]
 
 Note : You can get jwk issuer-uri from https://cognito-idp.{region}.amazonaws.com/{userPoolId}/.well-known/jwks.json
