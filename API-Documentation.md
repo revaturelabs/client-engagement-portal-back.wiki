@@ -4,4 +4,3 @@ In order to view the Swagger API Documentation, you must first have the applicat
 For a LocalHost Development environment, head on over to gettingStarted to learn how to start the local-host server.
 Once the server is started, you can view it in the browser by navigating to wherever the server is located and, go to port 9011, and open the resource: swagger-ui. For Example:
  * http://localhost:9011/swagger-ui/
-## Entity-Relationship Diagram
