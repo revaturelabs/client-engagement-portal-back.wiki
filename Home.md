@@ -21,7 +21,6 @@ Follow [This Link](https://github.com/revaturelabs/client-engagement-portal-back
 
 * [Getting Started](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Getting-Started)
 * [API Documentation](https://github.com/revaturelabs/client-engagement-portal-back/wiki/API-Documentation)
-* [Known Application Bugs](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Known-Application-Bugs)
 * [Spring Security using JWTs](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Spring-Security-Using-JWTs)
 * [JUnit Testing](https://github.com/revaturelabs/client-engagement-portal-back/wiki/JUnit-Testing)
-* [Prospective Features](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Prospective-Features)
+
