@@ -21,6 +21,7 @@ Follow [This Link](https://github.com/revaturelabs/client-engagement-portal-back
 
 * [Getting Started](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Getting-Started)
 * [API Documentation](https://github.com/revaturelabs/client-engagement-portal-back/wiki/API-Documentation)
+* [Jenkins AWS Pipeline](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Jenkins-AWS-Pipeline)
 * [Spring Security using JWTs](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Spring-Security-Using-JWTs)
 * [JUnit Testing](https://github.com/revaturelabs/client-engagement-portal-back/wiki/JUnit-Testing)
 
