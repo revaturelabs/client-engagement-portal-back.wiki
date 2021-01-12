@@ -14,10 +14,10 @@ The Client Engagement Portal is a full-stack Java-React application that is inte
 The Client Engagement Portal is Revature's way of letting their clients have up-to-the-moment information about the batches of software engineers that Revature is training for their clientele. The CEP also allows clients to request an intervention with the batch for whatever purposes they desire, as well as allowing clients to request additional talent if they require it. 
 
 
-## How to Get Started.
+## How to Get Started
 Follow [This Link](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Getting-Started)!
 
-## Wiki Index.
+## Wiki Index
 
 * [Getting Started](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Getting-Started)
 * [API Documentation](https://github.com/revaturelabs/client-engagement-portal-back/wiki/API-Documentation)
