@@ -10,7 +10,7 @@ Go to [the main branch of the repository](https://github.com/revaturelabs/client
 You will also need to obtain a JSON credentials file for connecting to Firebase for authentication. This file contains sensitive information, so it should be stored on your local machine and <b>NEVER</b> pushed to version control. 
 
 ## Starting Locally
-Import the project at the root directory containing the pom.xml into an IDE with Spring Tool Suite installed. You will also need [Lombok](https://projectlombok.org/setup/overview) installed in your IDE, because manually writing boilerplate is for nerds. All you should have to do after installing those dependencies set the environment variables listed below. Once you have completed these steps, go to the Spring Boot dashboard and start the project. It should automagically create the application jar and execute it.
+Import the project at the root directory containing the pom.xml into an IDE with Spring Tool Suite installed. You will also need [Lombok](https://projectlombok.org/setup/overview) installed in your IDE, because manually writing boilerplate is for nerds. All you should have to do after installing those dependencies is set the environment variables listed below. Once you have completed these steps, go to the Spring Boot dashboard and start the project. It should automagically create the application jar and execute it.
 
 ## Environment Variables
 This application uses the following environment variables for configuration. Make sure they are set properly on your system before starting the project. 
