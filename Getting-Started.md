@@ -23,5 +23,13 @@ This application uses the following environment variables for configuration. Mak
 
 <sub><a id='footnote'>1</a>. This is the JSON file referenced above that should <b>NOT</b> be pushed to version control.</sub>
 
+## Test Credentials
+The following credentials are on Firebase for testing purposes. (These users will need to be added to your database manually)
+Admin: 
+    - username/email- test@test.com 
+    - password-password
+Client: 
+    - username/email- client@client.com 
+    - password-password
 ## Starting on AWS
 Check out [This Link](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Jenkins-AWS-Pipeline) to get started!
