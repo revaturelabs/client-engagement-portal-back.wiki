@@ -30,8 +30,19 @@ Admin:
 - username/email- test@test.com 
 - password-password
 
+```
+insert into admin (email, first_name, last_name) values
+('test@test.com', 'Jane', 'Doe')
+```
+
 Client: 
 - username/email- client@client.com 
 - password-password
+
+```
+insert into client (company_name, email, phone_number) values
+('Google', 'client@client.com', '555-444-3333')
+```
+
 ## Starting on AWS
 Check out [This Link](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Jenkins-AWS-Pipeline) to get started!
