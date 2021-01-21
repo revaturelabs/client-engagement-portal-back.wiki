@@ -12,6 +12,11 @@ You will also need to obtain a JSON credentials file for connecting to Firebase 
 ## Starting Locally
 Import the project at the root directory containing the pom.xml into an IDE with Spring Tool Suite installed. You will also need [Lombok](https://projectlombok.org/setup/overview) installed in your IDE, because manually writing boilerplate is for nerds. All you should have to do after installing those dependencies is set the environment variables listed below. Once you have completed these steps, go to the Spring Boot dashboard and start the project. It should automagically create the application jar and execute it.
 
+Optionally you can build the project using the following command:
+> mvn clean package
+
+and run the JAR file in the target folder. 
+
 ## Environment Variables
 This application uses the following environment variables for configuration. Make sure they are set properly on your system before starting the project. 
 
@@ -23,26 +28,23 @@ This application uses the following environment variables for configuration. Mak
 
 <sub><a id='footnote'>1</a>. This is the JSON file referenced above that should <b>NOT</b> be pushed to version control.</sub>
 
+The project uses an H2 database by default, so the DB_URL, DB_USERNAME, and DB_PASSWORD environment variable values should be the default for h2. 
+- DB_URL: jdbc:h2:mem:testdb
+- DB_USERNAME: sa
+- DB_PASSWORD: password
+
+Optionally you can run this project with a postgresql database, just be sure to change the driver in the application.properties file and set the environment variables accordingly. 
+
 ## Test Credentials
-The following credentials are on Firebase for testing purposes. (These users will need to be added to your database manually)
+The following credentials are on Firebase for testing purposes. If you are using the default H2 database, the users will already be in the database. If using a postgresql database be sure to run the data.sql file in the resources directory on the database before running the application. 
 
 Admin: 
 - username/email- test@test.com 
 - password-password
 
-```
-insert into admin (email, first_name, last_name) values
-('test@test.com', 'Jane', 'Doe')
-```
-
 Client: 
 - username/email- client@client.com 
 - password-password
-
-```
-insert into client (company_name, email, phone_number) values
-('Google', 'client@client.com', '555-444-3333')
-```
 
 ## Starting on AWS
 Check out [This Link](https://github.com/revaturelabs/client-engagement-portal-back/wiki/Jenkins-AWS-Pipeline) to get started!
